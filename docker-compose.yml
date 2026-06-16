@@ -1,0 +1,9 @@
+services:
+  app:
+    image: basil-contact:latest
+    restart: unless-stopped
+    environment:
+      HOSTNAME: 0.0.0.0
+      PORT: 3000
+    ports:
+      - "11111:3000"
